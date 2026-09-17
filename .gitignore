@@ -3,8 +3,6 @@ node_modules/
 **/node_modules/
 
 # Environment variables
-.env
-.env.local
 
 # Logs and command output
 *.log
@@ -31,3 +29,4 @@ CON
 audit-report.json
 pr.md
 issue.md
+config.bat
